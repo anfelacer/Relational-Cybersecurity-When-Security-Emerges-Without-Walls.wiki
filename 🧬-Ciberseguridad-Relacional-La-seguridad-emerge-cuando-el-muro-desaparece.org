@@ -1,16 +1,16 @@
 
-🟣 Elevator Pitch (presentación breve)
+## 🟣 Elevator Pitch (presentación breve)
 Ciberseguridad Relacional propone un cambio radical en la forma en que entendemos la seguridad digital: la seguridad no se logra ocultando información detrás de muros, sino estableciendo acuerdos claros, responsables y trazables sobre qué ocurre cuando alguien accede a un dato.
 Al eliminar el muro —que produce puntos ciegos— y reconocer la apertura inevitable de los sistemas modernos, la seguridad emerge de relaciones situadas, reconocidas y en paridad, donde acceder implica cuidar.
 
-🟣 Inspiración
+## 🟣 Inspiración
 Esta propuesta nace de una experiencia vivida de apertura.
 No como ideal abstracto, sino como condición real de cuidado, supervivencia y dignidad.
 La historia nos ha enseñado que los mayores conflictos no nacen de lo que existe, sino de lo que se oculta. Como en El Señor de los Anillos, el problema no es el anillo, sino esconderlo: la opacidad crea imaginarios, miedos y violencias que no existirían si la realidad fuera reconocida tal como es.
 En el mundo digital contemporáneo, la llamada “transparencia” se ha convertido en una trampa. Promete claridad, pero en la práctica construye escenarios donde unos pocos saben y muchos no, donde se protege el muro y no lo que hay detrás. Esta falsa transparencia ha sido históricamente un mecanismo de control, no de cuidado.
 La apertura, en cambio, no promete inocencia. Reconoce que los sistemas actuales —con registros, logs, inteligencia artificial y blockchain— pueden registrar todo. Y al reconocerlo, desplaza la pregunta central: ya no se trata de impedir el acceso, sino de asumir la responsabilidad que implica acceder.
 
-🟣 El Problema
+## 🟣 El Problema
 Los sistemas actuales de ciberseguridad están diseñados para proteger estructuras, infraestructuras y muros simbólicos.
 Estos muros generan un punto ciego: nadie sabe realmente qué hay detrás, quién accedió, qué se hizo, ni quién debe responder cuando algo falla.
 En ese punto ciego se originan:
@@ -21,7 +21,7 @@ la violencia estructural,
 y la exclusión de poblaciones consideradas “riesgosas” o “no confiables”.
 La seguridad termina cuidando al sistema, al mercado o al activo, pero no a las personas que esos datos representan. Se delega el cuidado a terceros impersonales que no asumen consecuencias éticas ni humanas sobre el acceso a la información.
 
-🟣 La Propuesta
+## 🟣 La Propuesta
 Ciberseguridad Relacional elimina el muro como eje de la seguridad.
 No para negar el riesgo, sino para eliminar el punto ciego.
 La seguridad no se define por quién puede o no entrar, sino por qué ocurre cuando alguien entra.
@@ -33,7 +33,7 @@ Todo acceso implica responsabilidad.
 El cuidado no es opcional, es la condición del acceso.
 La apertura no significa exhibición total, sino reconocimiento honesto de que la información existe, es significativa y representa a alguien. Al desaparecer el muro, desaparece también la excusa del “nadie sabía”, del “se perdió”, del “no fue mi responsabilidad”.
 
-🟣 Impacto Humano y Social
+## 🟣 Impacto Humano y Social
 El impacto principal de esta propuesta es lógico, antes que tecnológico.
 Al desmontar la idea de que la seguridad depende del ocultamiento, se cuestiona uno de los pilares del poder contemporáneo: la acumulación de valor basada en la asimetría de información. El dinero, los mercados financieros y las infraestructuras digitales se han construido históricamente sobre la promesa de seguridad entendida como cierre.
 Ciberseguridad Relacional propone otra cosa:
@@ -42,7 +42,7 @@ Cuando la información es tratada como una extensión viva de alguien, el sistem
 La seguridad deja de ser vigilancia y se convierte en cuidado compartido.
 No desde la superioridad, sino desde la paridad.
 
-🟣 Cierre
+## 🟣 Cierre
 Cuando la seguridad deja de proteger muros y empieza a cuidar relaciones, la información deja de ser botín, mercancía o amenaza.
 Vuelve a ser lo que siempre fue: una expresión viva de alguien que merece ser cuidado.
 
