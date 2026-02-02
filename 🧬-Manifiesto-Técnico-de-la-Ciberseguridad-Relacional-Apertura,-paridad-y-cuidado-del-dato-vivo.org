@@ -1,0 +1,91 @@
+
+0. Nota de intención (cómo debe leerse este manifiesto)
+Este manifiesto no busca imponer una verdad ni ofrecer una solución cerrada.
+Es una invitación a reordenar la pregunta sobre la seguridad.
+No parte del miedo, sino de la experiencia.
+No parte del control, sino del reconocimiento.
+No parte del muro, sino de la relación.
+Está escrito para ser discutido, tensionado y ampliado.
+Porque sin tensión no hay cuidado, solo complacencia.
+
+1. Punto de partida: la seguridad ha sido mal planteada
+La ciberseguridad contemporánea se ha construido alrededor de una premisa errónea:
+que la protección de la información depende de su ocultamiento.
+Esta lógica ha producido:
+muros técnicos,
+opacidades legales,
+asimetrías de poder,
+y puntos ciegos donde ocurre la mayor parte del daño.
+El problema no es que la información exista.
+El problema es no saber qué ocurre cuando alguien accede a ella.
+
+2. El muro como generador de punto ciego
+Todo muro crea un “adentro” y un “afuera”.
+Pero, sobre todo, crea un no-saber.
+Cuando la información está detrás de un muro:
+se pierde la trazabilidad ética,
+se habilita la especulación,
+se normaliza la irresponsabilidad (“nadie sabía”, “se perdió”, “fue un fallo”).
+El muro no protege el dato.
+Protege la posibilidad de no responder por él.
+Por eso, el muro no es una solución técnica:
+es un dispositivo político.
+
+3. Transparencia vs apertura (distinción fundamental)
+La transparencia no es sinónimo de cuidado.
+La transparencia:
+exhibe,
+promete claridad,
+pero suele mantener asimetrías profundas.
+La apertura, en cambio:
+reconoce que los sistemas pueden registrar todo,
+no niega el acceso,
+desplaza el foco hacia la responsabilidad.
+Decir “transparencia responsable” es una contradicción.
+Como decir “violencia responsable”.
+La apertura no moraliza: exige hacerse cargo.
+
+4. Principio central: acceder es cuidar
+En la Ciberseguridad Relacional, el acceso no es neutro.
+Acceder a un dato implica:
+reconocer que ese dato representa a alguien,
+aceptar una obligación explícita de cuidado,
+asumir consecuencias por su uso, abuso o descuido.
+El sistema no pregunta primero quién eres,
+pregunta qué harás y cómo responderás.
+La seguridad no se basa en impedir,
+sino en hacer exigible la responsabilidad.
+
+5. El dato como entidad viva y situada
+Los datos no son objetos aislados.
+Son fragmentos de historias, cuerpos, decisiones y contextos.
+Tratar el dato como mercancía produce violencia.
+Tratarlo como extensión viva produce cuidado.
+Este cambio de mirada permite que personas que habitan múltiples identidades —profesionales, disidentes, usuarias de sustancias, personas viviendo con VIH, docentes, cuidadoras— puedan existir sin ser reducidas a “riesgos”.
+
+6. Seguridad, poder y mercado
+La seguridad es uno de los mercados más grandes del mundo porque el dinero mismo se construye sobre la promesa de seguridad.
+Futuros, derivados, activos digitales y sistemas financieros funcionan gracias a la ilusión de control que ofrecen los muros.
+Al eliminar el muro, la Ciberseguridad Relacional no destruye el valor:
+lo redefine.
+El valor deja de estar en acumular información
+y pasa a estar en cuidar bien cuando se accede.
+
+7. Impacto esperado
+Reducción de puntos ciegos.
+Disminución del abuso y la especulación.
+Mayor coherencia entre acceso, uso y responsabilidad.
+Sistemas más humanos, no por ser blandos, sino por ser honestos.
+La seguridad deja de ser vigilancia.
+Se convierte en cuidado distribuido en paridad.
+
+8. Cierre abierto
+La Ciberseguridad Relacional no promete un mundo sin riesgo.
+Promete un mundo sin excusas.
+Cuando el muro desaparece,
+la responsabilidad aparece.
+Y ahí, por fin,
+la seguridad deja de ser miedo
+y se convierte en relación.
+
+
